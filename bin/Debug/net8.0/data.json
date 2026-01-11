@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 0,
+    "Model": "Hummer",
+    "Year": 2010,
+    "Color": "SILVER"
+  },
+  {
+    "Id": 1,
+    "Model": "Ford Mustang",
+    "Year": 1980,
+    "Color": "Brown"
+  },
+  {
+    "Id": 2,
+    "Model": "Honda Civic",
+    "Year": 1999,
+    "Color": "WHITE"
+  },
+  {
+    "Id": 3,
+    "Model": "Dodge Charger",
+    "Year": 2014,
+    "Color": "Blue"
+  },
+  {
+    "Id": 4,
+    "Model": "BMW X5",
+    "Year": 2018,
+    "Color": "Black"
+  },
+  {
+    "Id": 5,
+    "Model": "Audi A4",
+    "Year": 2016,
+    "Color": "Silver"
+  },
+  {
+    "Id": 6,
+    "Model": "Toyota Corolla",
+    "Year": 2005,
+    "Color": "White"
+  },
+  {
+    "Id": 7,
+    "Model": "Mercedes C-Class",
+    "Year": 2019,
+    "Color": "Gray"
+  },
+  {
+    "Id": 8,
+    "Model": "Volkswagen Golf",
+    "Year": 2012,
+    "Color": "Red"
+  },
+  {
+    "Id": 9,
+    "Model": "Opel Astra",
+    "Year": 2008,
+    "Color": "Green"
+  }
+]

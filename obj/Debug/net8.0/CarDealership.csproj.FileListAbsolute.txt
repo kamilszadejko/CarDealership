@@ -1,0 +1,14 @@
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.AssemblyInfoInputs.cache
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.AssemblyInfo.cs
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.csproj.CoreCompileInputs.cache
+C:\Users\MSI\RiderProjects\CarDealership\bin\Debug\net8.0\CarDealership.deps.json
+C:\Users\MSI\RiderProjects\CarDealership\bin\Debug\net8.0\CarDealership.dll
+C:\Users\MSI\RiderProjects\CarDealership\bin\Debug\net8.0\CarDealership.pdb
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.dll
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\refint\CarDealership.dll
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.pdb
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\ref\CarDealership.dll
+C:\Users\MSI\RiderProjects\CarDealership\bin\Debug\net8.0\CarDealership.exe
+C:\Users\MSI\RiderProjects\CarDealership\bin\Debug\net8.0\CarDealership.runtimeconfig.json
+C:\Users\MSI\RiderProjects\CarDealership\obj\Debug\net8.0\CarDealership.genruntimeconfig.cache
